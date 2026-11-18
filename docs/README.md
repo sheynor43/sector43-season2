@@ -1,4 +1,4 @@
-<p align="center"><img src="../assets/logo.png" alt="Sector 43 · Season 2" width="480"></p>
+<p align="center"><img src="../assets/logo.png" alt="Sector 43 · Season 2" width="280"></p>
 
 # Вики Sector 43 · Season 2
 
@@ -6,7 +6,7 @@
 
 | Страница | О чём |
 |---|---|
-| [Установка и первый вход](01-ustanovka.md) | Лаунчер, сборка, регистрация, ресурспак |
+| [Установка и первый вход](01-ustanovka.md) | Prism, Modrinth App, TLauncher, регистрация, ресурспак |
 | [Что добавляют моды](02-mody.md) | Все моды сборки по категориям |
 | [Крафты](03-krafty.md) | Рецепты новых предметов и как их искать в игре |
 | [Мир](04-mir.md) | Биомы, Ад и Энд, структуры, мобы, дракон |

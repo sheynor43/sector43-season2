@@ -25,6 +25,43 @@ Java и NeoForge отдельно ставить не нужно: лаунчер
 2. Нажми **+** → **Import from file** и выбери `.mrpack`.
 3. Необязательные моды можно выключить потом: открой сборку → **Content** и сними переключатель у ненужного мода.
 
+## TLauncher
+
+TLauncher не умеет импортировать `.mrpack`, поэтому NeoForge и моды ставятся отдельно.
+
+### 1. NeoForge
+
+1. В TLauncher открой список версий и поищи **NeoForge 26.1.2**. Если она есть, выбери её и нажми **Установить**, затем переходи к шагу 2.
+2. Если такой версии нет:
+   - выбери в TLauncher обычную **Release 26.1.2** и один раз запусти игру, чтобы версия скачалась, затем закрой её;
+   - скачай установщик NeoForge **26.1.2** с [neoforged.net](https://neoforged.net/) (нужна Java 21 или новее: [Adoptium](https://adoptium.net/));
+   - запусти установщик, выбери **Install client** и укажи папку игры TLauncher (по умолчанию `%appdata%\.minecraft`);
+   - перезапусти TLauncher и выбери в списке версию **neoforge-26.1.2.…**.
+
+### 2. Моды
+
+Открой **PowerShell** (Пуск → «PowerShell») и вставь команду:
+
+```powershell
+irm https://raw.githubusercontent.com/sheynor43/sector43-season2/main/tools/install-mods.ps1 | iex
+```
+
+Скрипт возьмёт сборку из последнего релиза и скачает моды с Modrinth в `%appdata%\.minecraft\mods`, проверив каждый файл. По умолчанию ставятся и обязательные, и необязательные клиентские моды. В конце он покажет моды в папке, которых нет в сборке: их нужно убрать, иначе античит не пустит.
+
+Другая папка или только обязательные моды: [скачай скрипт](https://raw.githubusercontent.com/sheynor43/sector43-season2/main/tools/install-mods.ps1) и запусти так:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File install-mods.ps1 -ModsDir "D:\Games\.minecraft\mods" -NoOptional
+```
+
+После обновления сборки запусти команду ещё раз: скрипт докачает только изменённые моды.
+
+### 3. Память и запуск
+
+В настройках TLauncher выдели игре **6–8 ГБ** памяти, выбери версию NeoForge 26.1.2 и запускай.
+
+> Если при входе античит показывает **PZ-401** (java-агент), напиши администрации: некоторые сборки TLauncher подключают свои агенты для скинов.
+
 ## Первый вход
 
 1. **Multiplayer → Add Server**, адрес сервера — из анонса.

@@ -37,7 +37,7 @@
 | bad packets | WTHIT | [neo-0.12.2](https://modrinth.com/mod/badpackets/version/8PgyQyuN) |
 | Konkrete | Just Zoom | [1.10.1-26.1.1-neoforge](https://modrinth.com/mod/konkrete/version/S3KyS0Na) |
 | MidnightLib | Blur+, Cull Leaves | [1.10.0+26.1-neoforge](https://modrinth.com/mod/midnightlib/version/WQfVY6eb) |
-Под NeoForge 26.1.2 нет OptiFine, Embeddium и Oculus, поэтому в сборке Sodium и Iris без альтернатив. Оригинальный Freecam (с полётом сквозь блоки) и моды на fullbright запрещены.
+Под NeoForge 26.1.2 нет OptiFine, Embeddium и Oculus, поэтому в сборке Sodium и Iris без альтернатив. **Voxy** выходит только для Fabric и на NeoForge не запустится; для дальней прорисовки используй **Distant Horizons** из таблицы. Оригинальный Freecam (с полётом сквозь блоки) и моды на fullbright запрещены.
 
 Хочешь мод, которого нет в списке? Напиши администрации. Если это клиентский мод без преимущества в игре, его добавят в разрешённые.
 
