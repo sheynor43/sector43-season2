@@ -27,34 +27,28 @@ Java и NeoForge отдельно ставить не нужно: лаунчер
 
 ## TLauncher
 
-TLauncher не умеет импортировать `.mrpack`, поэтому NeoForge и моды ставятся отдельно.
+TLauncher не умеет импортировать `.mrpack`, поэтому NeoForge ставится отдельно, а моды — архивом в папку `mods`.
 
 ### 1. NeoForge
 
 1. В TLauncher открой список версий и поищи **NeoForge 26.1.2**. Если она есть, выбери её и нажми **Установить**, затем переходи к шагу 2.
 2. Если такой версии нет:
    - выбери в TLauncher обычную **Release 26.1.2** и один раз запусти игру, чтобы версия скачалась, затем закрой её;
-   - скачай установщик NeoForge **26.1.2** с [neoforged.net](https://neoforged.net/) (нужна Java 21 или новее: [Adoptium](https://adoptium.net/));
+   - скачай установщик NeoForge **26.1.2** с [neoforged.net](https://neoforged.net/) (нужна Java 25: [Adoptium](https://adoptium.net/));
    - запусти установщик, выбери **Install client** и укажи папку игры TLauncher (по умолчанию `%appdata%\.minecraft`);
    - перезапусти TLauncher и выбери в списке версию **neoforge-26.1.2.…**.
 
 ### 2. Моды
 
-Открой **PowerShell** (Пуск → «PowerShell») и вставь команду:
+1. Скачай из [последнего релиза](https://github.com/sheynor43/sector43-season2/releases/latest) архив модов:
+   - `Sector43-<версия>-mods.zip` — все моды сборки, включая необязательные (миникарта, шейдеры, зум и т.п.);
+   - `Sector43-<версия>-mods-required.zip` — только обязательные, если нужен минимум.
+2. Открой папку игры: `Win + R` → `%appdata%\.minecraft` → папка `mods` (если её нет — создай).
+3. Удали из `mods` всё старое и распакуй туда архив. Jar-файлы должны лежать прямо в `mods`, без вложенной папки.
 
-```powershell
-irm https://raw.githubusercontent.com/sheynor43/sector43-season2/main/tools/install-mods.ps1 | iex
-```
+Ненужный необязательный мод можно просто удалить из `mods`. Добавлять можно только моды из [списка разрешённых](06-svoi-mody.md), иначе античит не пустит.
 
-Скрипт возьмёт сборку из последнего релиза и скачает моды с Modrinth в `%appdata%\.minecraft\mods`, проверив каждый файл. По умолчанию ставятся и обязательные, и необязательные клиентские моды. В конце он покажет моды в папке, которых нет в сборке: их нужно убрать, иначе античит не пустит.
-
-Другая папка или только обязательные моды: [скачай скрипт](https://raw.githubusercontent.com/sheynor43/sector43-season2/main/tools/install-mods.ps1) и запусти так:
-
-```powershell
-powershell -ExecutionPolicy Bypass -File install-mods.ps1 -ModsDir "D:\Games\.minecraft\mods" -NoOptional
-```
-
-После обновления сборки запусти команду ещё раз: скрипт докачает только изменённые моды.
+После обновления сборки снова очисти `mods` и распакуй свежий архив.
 
 ### 3. Память и запуск
 
