@@ -20,7 +20,7 @@
 | Cull Leaves | оптимизация листвы | [4.1.2+26.1-neoforge](https://modrinth.com/mod/cull-leaves/version/LCAZCdCv) |
 | Distant Horizons | дальняя прорисовка | [3.3.3-26.1.2](https://modrinth.com/mod/distanthorizons/version/QHxoccsN) |
 | Dynamic FPS | меньше нагрузки, когда игра свёрнута | [3.11.7](https://modrinth.com/mod/dynamic-fps/version/V6JHyPSD) |
-| Fair Freecam | ещё один честный freecam | [26.7.0](https://modrinth.com/mod/fairfreecam/version/ADwzncRC) |
+| Fair Freecam | ещё один честный freecam. Ставить вместо Freecam (Fair Play) из сборки: вместе игра не запустится | [26.7.0](https://modrinth.com/mod/fairfreecam/version/ADwzncRC) |
 | JourneyMap | карта, вместо Xaero's | [26.1.2-6.0.10+neoforge](https://modrinth.com/mod/journeymap/version/9CsaQLo2) |
 | Just Zoom | зум через подзорную трубу | [3.1.0-26.1.2-neoforge](https://modrinth.com/mod/just-zoom/version/sOwgbHUs) |
 | Ok Zoomer - It's Zoom! | зум, вместо Zoomify | [17.0.0-beta.7](https://modrinth.com/mod/ok-zoomer/version/2LEV4zNa) |
