@@ -82,4 +82,5 @@
 
 - **[JEI](https://modrinth.com/mod/jei)**: `R` — рецепт предмета под курсором, `U` — где используется.
 - **[Jade](https://modrinth.com/mod/jade)**: подсказка вверху экрана о блоке или мобе, на которого смотришь.
+- **[Better Search](https://modrinth.com/mod/bettersearch)** (по желанию): поиск в JEI и меню на русском и английском одновременно и с опечатками. Языки — в настройках мода.
 - **[AppleSkin](https://modrinth.com/mod/appleskin)**: показывает, сколько насыщения даст еда.

@@ -82,6 +82,7 @@
 | [Freecam (Fair Play)](https://modrinth.com/mod/legacyfreecam) | Свободная камера без полёта сквозь блоки и без взаимодействия с миром |
 | [Forgematica](https://modrinth.com/mod/forgematica) | Схематики, как Litematica |
 | [JEI](https://modrinth.com/mod/jei) · [вики](https://github.com/mezz/JustEnoughItems/wiki), [Jade](https://modrinth.com/mod/jade), [AppleSkin](https://modrinth.com/mod/appleskin) | Рецепты, подсказка «на что смотришь», насыщение еды |
+| [Better Search](https://modrinth.com/mod/bettersearch) | Поиск в JEI и меню на любом языке и с опечатками |
 | [Sodium](https://modrinth.com/mod/sodium) · [вики](https://github.com/CaffeineMC/sodium/wiki), [Iris](https://modrinth.com/mod/iris) | Больше FPS и шейдеры |
 | [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks), [Controlling](https://modrinth.com/mod/controlling) | Удобный инвентарь, поиск по клавишам |
 | [3D Skin Layers](https://modrinth.com/mod/3dskinlayers), [Not Enough Animations](https://modrinth.com/mod/not-enough-animations), [AmbientSounds](https://modrinth.com/mod/ambientsounds), [ETF](https://modrinth.com/mod/entitytexturefeatures), [EMF](https://modrinth.com/mod/entity-model-features) · [вики](https://github.com/Traben-0/Entity_Model_Features/blob/master/FEATURES.md), [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) · [вики](https://lambdaurora.dev/projects/lambdynamiclights/docs/v4), [Chat Heads](https://modrinth.com/mod/chat-heads) | Графика, анимации и звуки |
