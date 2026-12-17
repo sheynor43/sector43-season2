@@ -33,7 +33,7 @@
 ## Общение
 
 - **Голосовой чат** ([Plasmo Voice](https://modrinth.com/mod/plasmo-voice) · [документация](https://plasmovoice.com/)): тебя слышат те, кто рядом. Настройки и выбор микрофона — клавиша `V`.
-- **Эмоции** ([Emotecraft](https://modrinth.com/mod/emotecraft) · [документация](https://docs.zigythebird.com/emotecraft)): меню эмоций — клавиша `B`.
+- **Эмоции** ([Emotecraft](https://modrinth.com/mod/emotecraft) · [документация](https://docs.zigythebird.com/emotecraft)): меню эмоций — клавиша `B`. Набор эмоций сервера (как в прошлом сезоне): скачай [Sector43-emotes.zip](https://github.com/sheynor43/sector43-season2/releases/latest/download/Sector43-emotes.zip) и распакуй в папку `emotes` в папке игры (рядом с `mods`), потом перезапусти игру.
 - **Сесть**: посмотри вниз, дважды нажми `Shift` и нажми ПКМ ([Sit Anywhere!](https://modrinth.com/mod/sit-anywhere)).
 - **Ползти**: клавиша мода [Crawl](https://modrinth.com/mod/crawl) (поиск в управлении: `crawl`).
 - **Погладить**: `Shift` + ПКМ по игроку или мобу пустой рукой ([PatPat](https://modrinth.com/mod/patpat)).
