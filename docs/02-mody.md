@@ -67,6 +67,7 @@
 | Мод | Что делает |
 |---|---|
 | [Plasmo Voice](https://modrinth.com/mod/plasmo-voice) · [вики](https://plasmovoice.com/) | Голосовой чат: слышно тех, кто рядом, и с той стороны, откуда говорят |
+| [LazoDiscs](https://modrinth.com/mod/lazodiscs) | Свои пластинки по прямой ссылке на mp3/ogg, играют через голосовой чат. YouTube не работает, подробнее в [Полезном](05-poleznoe.md#общение) |
 | [Emotecraft](https://modrinth.com/mod/emotecraft) · [вики](https://docs.zigythebird.com/emotecraft) | Эмоции и анимации персонажа |
 | [Customizable Player Models](https://modrinth.com/mod/custom-player-models) · [вики](https://github.com/tom5454/CustomPlayerModels/wiki) | Свои 3D-модели вместо обычного скина |
 | [PatPat](https://modrinth.com/mod/patpat) · [вики](https://github.com/LopyMine/PatPat/wiki) | Погладить игрока или моба |

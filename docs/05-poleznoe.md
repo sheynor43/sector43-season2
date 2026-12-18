@@ -34,6 +34,10 @@
 
 - **Голосовой чат** ([Plasmo Voice](https://modrinth.com/mod/plasmo-voice) · [документация](https://plasmovoice.com/)): тебя слышат те, кто рядом. Настройки и выбор микрофона — клавиша `V`.
 - **Эмоции** ([Emotecraft](https://modrinth.com/mod/emotecraft) · [документация](https://docs.zigythebird.com/emotecraft)): меню эмоций — клавиша `B`. Набор эмоций сервера (как в прошлом сезоне): скачай [Sector43-emotes.zip](https://github.com/sheynor43/sector43-season2/releases/latest/download/Sector43-emotes.zip) и распакуй в папку `emotes` в папке игры (рядом с `mods`), потом перезапусти игру.
+- **Свои пластинки** ([LazoDiscs](https://modrinth.com/mod/lazodiscs)): возьми в руку любую музыкальную пластинку и введи `/lazodisc burn <ссылка> [название]`, потом поставь её в проигрыватель. Звук идёт через голосовой чат, громкость в настройках Plasmo Voice (`V`), строка «Discs».
+  - **Работают прямые ссылки на файл** mp3, ogg, wav или flac: ссылка должна открывать сам файл, а не страницу с плеером.
+  - **YouTube, Spotify, SoundCloud и поиск `/lazodisc search` не работают**: YouTube требует вход с адреса сервера, а до SoundCloud сервер не достучаться.
+  - **Dropbox** даёт страницу вместо файла. Если всё же берёшь оттуда, замени в конце ссылки `dl=0` на `dl=1`. Надёжнее залить файл туда, где есть прямая ссылка.
 - **Сесть**: посмотри вниз, дважды нажми `Shift` и нажми ПКМ ([Sit Anywhere!](https://modrinth.com/mod/sit-anywhere)).
 - **Ползти**: клавиша мода [Crawl](https://modrinth.com/mod/crawl) (поиск в управлении: `crawl`).
 - **Погладить**: `Shift` + ПКМ по игроку или мобу пустой рукой ([PatPat](https://modrinth.com/mod/patpat)).
