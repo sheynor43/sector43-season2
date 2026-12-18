@@ -22,6 +22,7 @@
 | Cull Leaves | оптимизация листвы | [4.1.2+26.1-neoforge](https://modrinth.com/mod/cull-leaves/version/LCAZCdCv) |
 | Distant Horizons | дальняя прорисовка | [3.3.3-26.1.2](https://modrinth.com/mod/distanthorizons/version/QHxoccsN) |
 | Dynamic FPS | меньше нагрузки, когда игра свёрнута | [3.11.7](https://modrinth.com/mod/dynamic-fps/version/V6JHyPSD) |
+| Essential | косметика, скриншоты, друзья | [1.5.3](https://modrinth.com/mod/essential/version/uymzrGQS) |
 | Euphoria Patches | дополнение к шейдерам Complementary r5.10.1 | [1.11.7-r5.10.1-neoforge](https://modrinth.com/mod/euphoria-patches/version/f3XBhmT4) |
 | Fair Freecam | ещё один честный freecam. Ставить вместо Freecam (Fair Play) из сборки: вместе игра не запустится | [26.7.0](https://modrinth.com/mod/fairfreecam/version/ADwzncRC) |
 | Falling Leaves | падающие листья | [26.1.2-3.1.0](https://modrinth.com/mod/fallingleavesforge/version/WKteUI1m) |
